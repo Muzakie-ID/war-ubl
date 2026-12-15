@@ -3,11 +3,11 @@
 """
 xiaomi-ubl — Xiaomi bootloader unlock helper for Linux.
 
-Combines three projects into one command-line tool:
+Combines two projects into one command-line tool:
   * war-ubl (HeroRBL)  -> timed "apply for unlock" at 00:00 Beijing time
   * MiUnlockApp        -> Xiaomi account login, session exchange, request signing,
-                          data-center selection, fastboot token parsing
-  * miunlock (penn5)   -> PC unlock flow: nonce -> device/clear -> ahaUnlock -> fastboot
+                          data-center selection, fastboot token parsing and the
+                          unlock flow: nonce -> device/clear -> ahaUnlock -> fastboot
 
 Commands:
   login   --for apply|unlock   sign in to your Xiaomi account and save the session

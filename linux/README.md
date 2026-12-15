@@ -1,12 +1,11 @@
 # xiaomi-ubl — Unlock Bootloader Xiaomi dari Linux
 
-Satu script CLI yang menggabungkan tiga repo:
+Satu script CLI yang menggabungkan dua repo:
 
 | Sumber | Yang diambil |
 | :--- | :--- |
 | **war-ubl** (HeroRBL) | Pengajuan izin unlock di Mi Community tepat 00:00 waktu Beijing: sinkron NTP, ukur latensi, beberapa request terjadwal lewat koneksi TLS yang sudah dibuka. |
-| **MiUnlockApp** | Login akun Xiaomi (password + kode email/SMS, atau QR), pertukaran token layanan, algoritma tanda tangan `unlock.update.*`, pemilihan data center berdasarkan uid, cara membaca token fastboot (MIUI & HyperOS). |
-| **miunlock** (penn5) | Alur unlock ala PC: `nonce` → `device/clear` → `ahaUnlock` → `fastboot stage` + `oem unlock`. |
+| **MiUnlockApp** | Login akun Xiaomi (password + kode email/SMS, atau QR), pertukaran token layanan, algoritma tanda tangan `unlock.update.*`, pemilihan data center berdasarkan uid, cara membaca token fastboot (MIUI & HyperOS), dan alur unlock: `nonce` → `device/clear` → `ahaUnlock` → `fastboot stage` + `oem unlock`. |
 
 Bedanya dengan war-ubl: **tidak perlu lagi sniffing cookie** pakai aplikasi VPN — cukup login. Cookie manual tetap bisa dipakai lewat `--cookie`.
 
